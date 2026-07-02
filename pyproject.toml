@@ -1,0 +1,11 @@
+[project]
+name = "vision-language-assistant"
+version = "0.1.0"
+description = "Vision-language assistant for image captioning, visual question answering, and French translation."
+requires-python = ">=3.10"
+
+[tool.black]
+line-length = 100
+
+[tool.ruff]
+line-length = 100

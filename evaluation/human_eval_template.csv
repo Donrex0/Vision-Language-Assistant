@@ -1,0 +1,2 @@
+image_path,generated_caption,object_correctness_1_to_5,action_correctness_1_to_5,attribute_correctness_1_to_5,fluency_1_to_5,completeness_1_to_5,error_type,comments
+examples/example.jpg,,,,,,,,
